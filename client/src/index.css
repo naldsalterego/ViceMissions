@@ -1,0 +1,11 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer components {
+  .fld { @apply w-full rounded border border-white/20 bg-vice px-3 py-2.5 text-base text-white outline-none focus:border-cyan; }
+  .btn { @apply flex-1 rounded bg-pink px-4 py-3 font-bold text-white shadow-[0_0_14px_#ff2a8566] disabled:opacity-40; }
+  .btn-ghost { @apply flex-1 rounded border border-white/30 px-4 py-3 font-bold text-white; }
+  .card { @apply grid gap-2 rounded border border-l-4 border-white/10 border-l-pink bg-panel p-3; }
+}
+html, body { background: #0D0618; color: #eee; font-weight: 500; font-size: 17px; }
+.pin { width: 18px; height: 18px; border-radius: 50%; background: #FF2A85; border: 2px solid #fff; box-shadow: 0 0 14px #FF2A85; }
+@keyframes pop { from { transform: scale(1.5); opacity: 0 } }
+.pop { animation: pop .4s } @media (prefers-reduced-motion: reduce) { .pop { animation: none } }
